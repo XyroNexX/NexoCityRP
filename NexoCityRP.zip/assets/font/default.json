@@ -1,0 +1,39 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/owner.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [ "\uE001" ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/admin.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [ "\uE002" ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/mod.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [ "\uE003" ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/vip.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [ "\uE004" ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/user.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [ "\uE005" ]
+    }
+  ]
+}
